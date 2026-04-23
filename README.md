@@ -10,7 +10,6 @@
     * [安装方法](#安装方法)
     * [获取token方法](#获取token方法)
     * [To Do List](#to-do-list)
-    * [Discussing](#discussing)
     * [感谢以下大神的肩膀](#感谢以下大神的肩膀)
     * [Star历史](#Star历史)
 
@@ -96,20 +95,6 @@
 - etc...
 
 
-## Discussing
-
-- [在GitHub上提问](https://github.com/scoful/cloudSkyMonster/issues/new "在GitHub上提问")
-- wechat：scoful
-- QQ：1269717999
-- email：1269717999@qq.com
-
-
-
-![微信赞赏码](https://fc.sinaimg.cn/large/692b2078gy1gbslrzhjmfj20gh0ettca.jpg)
-
-![支付宝赞赏码](https://fc.sinaimg.cn/large/692b2078gy1hlbzrivgaxj20bf0ccdhu.jpg)
-
-
 ------
 
 ## 感谢以下大神的肩膀
@@ -146,7 +131,6 @@
 
 ## Star历史
 
-[![Star History Chart](https://starchart.cc/scoful/cloudSkyMonster.svg)](https://starchart.cc/scoful/cloudSkyMonster)
+[![Star History Chart](https://starchart.cc/minghua-123/N-Tab.svg)](https://starchart.cc/minghua-123/N-Tab)
 
-You are my ![Visitor Count](https://profile-counter.glitch.me/scoful/count.svg)th visitor
-
+You are my ![Visitor Count](https://profile-counter.glitch.me/minghua-123/count.svg)th visitor
